@@ -41,6 +41,6 @@ python3 analyze.py           # rebuild results.json and charts
   were not double-coded.
 - App Store only (Reddit blocks scripted access). IT and compliance buyers don't write App Store reviews, so
   security and procurement blockers aren't sized here.
-- Market inputs: 3M+ users (Plaud's site), ~50% paid (CEO via Bloomberg, Jun 2026), Team at UK list £20/user/month (~$300/yr); work share and team size come from the reviews. Product features checked against Plaud's Team page on 2026-12-10.
+- Market inputs: 3M+ users (Plaud's site), about 50% paid (CEO via Bloomberg, Jun 2026), Team at UK list £20/user/month (about $300/yr); work share and team size come from the reviews. Product features checked against Plaud's Team page on 2026-12-10.
 
 Analysis from public data. Not affiliated with Plaud.
