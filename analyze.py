@@ -100,7 +100,7 @@ for app in ["Plaud", "Otter", "Granola", "Fireflies", "Read AI", "Notta"]:
     res["competitor_keyword_share_pct"][app] = {"pct": round(n / len(rs) * 100), "n": len(rs)}
 
 # sizing range (inputs explained in the README)
-inputs = {"paying_users": 1_000_000, "work_share": 0.40, "extra_seats_per_team": 4, "seat_price_usd_yr": 300}
+inputs = {"paying_users": 1_500_000, "work_share": 0.40, "extra_seats_per_team": 4, "seat_price_usd_yr": 300}
 res["sizing_inputs"] = inputs
 work_users = inputs["paying_users"] * inputs["work_share"]
 res["sizing_new_arr_usd"] = {f"{p}%": round(work_users * p / 100 * inputs["extra_seats_per_team"] * inputs["seat_price_usd_yr"])

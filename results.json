@@ -98,14 +98,14 @@
     }
   },
   "sizing_inputs": {
-    "paying_users": 1000000,
+    "paying_users": 1500000,
     "work_share": 0.4,
     "extra_seats_per_team": 4,
     "seat_price_usd_yr": 300
   },
   "sizing_new_arr_usd": {
-    "1%": 4800000,
-    "2%": 9600000,
-    "5%": 24000000
+    "1%": 7200000,
+    "2%": 14400000,
+    "5%": 36000000
   }
 }

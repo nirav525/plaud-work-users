@@ -1,6 +1,6 @@
 # Plaud's work users: a growth brief from public App Store reviews
 
-**The brief:** [report/Plaud_Work_Users_Brief.pdf](report/Plaud_Work_Users_Brief.pdf) (3 pages)
+**The brief:** [report/Plaud_Work_Users_Brief.pdf](report/Plaud_Work_Users_Brief.pdf) (1 page)
 
 I put this together for Plaud's Global Strategy team. The question: is demand for Plaud Team already visible
 in how people use Plaud today, and what stands in the way?
@@ -9,12 +9,13 @@ in how people use Plaud today, and what stands in the way?
 
 - 42% of 695 recent Plaud reviews (291) describe using it for work. Those reviewers rate it 4.7, vs 3.5 for
   everyone else.
-- Teams are forming without a sales process: people buy devices for colleagues and roll Plaud out to staff
-  after a personal trial.
-- Work users ask most for integrations (Salesforce, Outlook, export, an API), then speaker accuracy and team
-  sharing.
-- Recommendation: turn those teams into Team accounts, starting with an 8-week sales-team pilot. If 2% of work
-  users bring in a team of four, that is roughly $10M in new ARR (range: $5M at 1% to $24M at 5%).
+- Teams are forming without a sales process: people buy devices for colleagues and roll Plaud out to staff.
+- What work users ask for (sharing without the reader logging in, Outlook, Salesforce) already exists in Plaud
+  Team. The gap is discovery, not product. The exception is remembered speaker names, removed in 4.0: the most
+  common complaint in 1-star reviews since October 2026.
+- Three moves: offer Team at the moment of need (sharing, calendar, several users on one work domain), bring
+  back remembered speakers, and prove it with an 8-week sales-team pilot. If 2% of work users bring a team of
+  four, that is roughly $14M in new ARR (range: $7M at 1% to $36M at 5%).
 
 ## How it was done
 
@@ -40,6 +41,6 @@ python3 analyze.py           # rebuild results.json and charts
   were not double-coded.
 - App Store only (Reddit blocks scripted access). IT and compliance buyers don't write App Store reviews, so
   security and procurement blockers aren't sized here.
-- Market inputs (users, paid share, Team price) come from public reporting and Plaud's UK Team pricing.
+- Market inputs: 3M+ users (Plaud's site), ~50% paid (CEO via Bloomberg, Jun 2026), Team at UK list £20/user/month (~$300/yr); work share and team size come from the reviews. Product features checked against Plaud's Team page on 2026-12-10.
 
 Independent analysis from public data. Not affiliated with Plaud.
