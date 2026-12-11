@@ -1,0 +1,111 @@
+{
+  "reviews_all_apps": 2639,
+  "plaud_reviews": 695,
+  "date_range": [
+    "2023-12-15",
+    "2026-12-09"
+  ],
+  "work_reviews": 291,
+  "work_share_pct": 42,
+  "avg_rating_work": 4.7,
+  "avg_rating_other": 3.5,
+  "work_segments": {
+    "General business meetings": 198,
+    "Sales and field": 30,
+    "Consulting and coaching": 25,
+    "Research and writing": 16,
+    "Healthcare": 11,
+    "Legal": 7,
+    "Personal": 2,
+    "Education": 2
+  },
+  "work_asks": {
+    "Integrations and export": 25,
+    "App quality and bugs": 16,
+    "Transcript and speaker accuracy": 13,
+    "Team sharing and multi-device": 12,
+    "Language detection": 9,
+    "Price and minutes": 9,
+    "Hardware and battery": 9,
+    "Privacy and compliance": 2,
+    "Support and billing": 1
+  },
+  "rating_by_half": {
+    "2025 H1": {
+      "avg": 4.19,
+      "n": 57
+    },
+    "2025 H2": {
+      "avg": 3.84,
+      "n": 164
+    },
+    "2026 H1": {
+      "avg": 4.22,
+      "n": 200
+    },
+    "2026 H2": {
+      "avg": 3.86,
+      "n": 236
+    }
+  },
+  "rating_sep_dec_2026": {
+    "avg": 3.65,
+    "n": 138
+  },
+  "speaker_complaints_oct_dec_2026": {
+    "n": 7,
+    "one_star": 6,
+    "ids": [
+      616,
+      636,
+      648,
+      663,
+      669,
+      675,
+      676
+    ]
+  },
+  "welsh_language_reviews": {
+    "n": 10,
+    "from": "2025-10",
+    "to": "2026-02"
+  },
+  "billing_complaints": 26,
+  "competitor_keyword_share_pct": {
+    "Plaud": {
+      "pct": 8,
+      "n": 695
+    },
+    "Otter": {
+      "pct": 6,
+      "n": 1172
+    },
+    "Granola": {
+      "pct": 13,
+      "n": 272
+    },
+    "Fireflies": {
+      "pct": 19,
+      "n": 131
+    },
+    "Read AI": {
+      "pct": 18,
+      "n": 40
+    },
+    "Notta": {
+      "pct": 2,
+      "n": 329
+    }
+  },
+  "sizing_inputs": {
+    "paying_users": 1000000,
+    "work_share": 0.4,
+    "extra_seats_per_team": 4,
+    "seat_price_usd_yr": 300
+  },
+  "sizing_new_arr_usd": {
+    "1%": 4800000,
+    "2%": 9600000,
+    "5%": 24000000
+  }
+}

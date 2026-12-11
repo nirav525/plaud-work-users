@@ -1,0 +1,6 @@
+# private working notes (interview details, decisions) never go public
+FINDINGS_DRAFT.md
+# raw review text stays local; collect_reviews.py re-fetches it from Apple's public feed
+data/raw/
+__pycache__/
+.DS_Store
