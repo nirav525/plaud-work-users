@@ -43,4 +43,4 @@ python3 analyze.py           # rebuild results.json and charts
   security and procurement blockers aren't sized here.
 - Market inputs: 3M+ users (Plaud's site), ~50% paid (CEO via Bloomberg, Jun 2026), Team at UK list £20/user/month (~$300/yr); work share and team size come from the reviews. Product features checked against Plaud's Team page on 2026-12-10.
 
-Independent analysis from public data. Not affiliated with Plaud.
+Analysis from public data. Not affiliated with Plaud.
